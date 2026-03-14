@@ -16,9 +16,7 @@ I am a Mechatronics Engineer based in Stuttgart, Germany, with experience in rob
 
 <h3 align="left">Featured Work</h3>
 
-- 🤖 [Object Sorting Robot](https://github.com/takalkartejas/object_sorting_robot) — ROS-based object sorting using ArUco markers, MoveIt, and navigation
 - 🚘 [LiDAR & Radar Data Processing](https://github.com/takalkartejas/LidarRadar_task1) — sensor data processing for vehicle position, dimensions, velocity, and distance estimation
-- 🧭 [Maze Solving Robot](https://github.com/takalkartejas/maze-solving-turtlebot) — TurtleBot navigation in ROS/Gazebo using LiDAR-based mapping and control
 - 🎮 [Remote Controlled Robot](https://github.com/takalkartejas/website-controlled-robot) — Python + Node.js robot control with live environment mapping
 - 🏎️ Vision-Based Robot Navigation — black line and ArUco marker detection with Raspberry Pi and RP LiDAR
 
